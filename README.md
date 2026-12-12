@@ -87,4 +87,6 @@ Then say "record this decision", "what did I decide?" or "did you forget what I 
 
 Backlog OS ($39) adds the full `missing` list, cards with handoff notes, an index, a morning brief, a 4-times-a-day refresh cycle, session hooks and a worked example. Don't cut your rules — move the detail into cards: https://vivastory4.gumroad.com/l/backlog-os
 
+**Want every Pro tool?** [Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle) puts all 16 in one bundle for $49, one payment.
+
 Not affiliated with Anthropic.
