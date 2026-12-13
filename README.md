@@ -2,6 +2,8 @@
 
 *Part of the [Vivaminima tools](https://github.com/vivaminima) for Claude Code users.*
 
+**Want more?** [Backlog OS](https://vivastory4.gumroad.com/l/backlog-os?utm_source=github-readme&utm_campaign=directive-ledger) turns each decision into a card with handoff notes, $39 one-time. Or get [all 16 Pro tools for $49](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle), one payment.
+
 <img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/run/directive-ledger.png" width="760" alt="directive-ledger: real output of the free version on a made-up sample">
 
 Keep your AI coding decisions in an append-only log, so new sessions can recover what matters without rereading the entire conversation.
@@ -51,7 +53,7 @@ Times are UTC. Each line is the first 120 characters.
 - 2026-03-19 11:20  Never email the whole list twice in one week.
 - 2026-03-19 13:07  The installer must work offline.
 - 2026-03-19 14:30  Ask me before you delete any customer file.
-+1 more. Backlog OS shows the full list, turns each decision into a card, and keeps handoff notes: https://vivastory4.gumroad.com/l/backlog-os
++1 more. Backlog OS shows the full list, turns each decision into a card, and keeps handoff notes: https://vivastory4.gumroad.com/l/backlog-os?utm_source=github-readme&utm_campaign=directive-ledger
 
 lines skipped (could not be read): 1
 typed by a person 8 · in the ledger 2 · candidates 6
@@ -85,7 +87,7 @@ Then say "record this decision", "what did I decide?" or "did you forget what I 
 
 ## Want the full system?
 
-Backlog OS ($39) adds the full `missing` list, cards with handoff notes, an index, a morning brief, a 4-times-a-day refresh cycle, session hooks and a worked example. Don't cut your rules — move the detail into cards: https://vivastory4.gumroad.com/l/backlog-os
+Backlog OS ($39) adds the full `missing` list, cards with handoff notes, an index, a morning brief, a 4-times-a-day refresh cycle, session hooks and a worked example. Don't cut your rules — move the detail into cards: https://vivastory4.gumroad.com/l/backlog-os?utm_source=github-readme&utm_campaign=directive-ledger
 
 **Want every Pro tool?** [Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle) puts all 16 in one bundle for $49, one payment.
 
